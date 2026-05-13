@@ -1,4 +1,4 @@
-package java.ru.netology.javaqa.hwcycles;
+package ru.netology.javaqa.hwcycles;
 
 public class CalculationOfRest {
     public int calculate(int income, int expenses, int threshold) {

@@ -1,7 +1,7 @@
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-import java.ru.netology.javaqa.hwcycles.CalculationOfRest;
+import ru.netology.javaqa.hwcycles.CalculationOfRest;
 
 public class CalculationOfRestTest {
 
